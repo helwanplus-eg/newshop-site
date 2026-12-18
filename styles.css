@@ -192,6 +192,14 @@ h1 {
 .card-cta .arrow { transition: transform .18s ease; }
 .card-cta:hover .arrow { transform: translateX(-4px); }
 .fineprint { margin: 26px 0 0; font-size: .84rem; color: var(--muted); }
+.price { display: flex; align-items: baseline; gap: 6px; margin: 0 0 12px; }
+.price-num { font-family: var(--body); font-size: 1.55rem; font-weight: 600; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+.price-cur { font-size: .85rem; color: var(--muted); }
+.price-ask { font-size: .95rem; color: var(--muted); }
+.partners { margin: 0 0 26px; }
+.partners-label { font-size: .8rem; letter-spacing: .06em; color: var(--muted); margin: 0 0 12px; }
+.partners ul { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; }
+.partners li { font-size: .85rem; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink-soft); }
 
 /* ---------- split sections ---------- */
 .split { display: grid; grid-template-columns: 1.05fr .95fr; gap: clamp(32px, 6vw, 72px); align-items: start; }
